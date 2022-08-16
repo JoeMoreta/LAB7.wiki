@@ -7,8 +7,6 @@
 
 ## 2. MARCO TEÓRICO 
 
-![image](https://user-images.githubusercontent.com/105681693/179151650-10624e47-cb10-496d-9e27-3d0095aaeffb.png)
-
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
