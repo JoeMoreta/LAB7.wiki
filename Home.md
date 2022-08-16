@@ -165,6 +165,32 @@ b. Utilice un multímetro para medir el voltaje variando la frecuencia entre los
 
 ![image](https://user-images.githubusercontent.com/105696051/184939655-cceffba6-0da7-4fe2-8aa6-738384e4c031.png)
 
+c. Utilice un multímetro para medir la corriente que atraviesa la resistencia variando la frecuencia entre los valores 0, 10, 50, 100, 500, 1000 Hz. Anote los resultados.
+
+* 0 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939991-fa86bb5a-1a50-45fc-a78f-e4f5759d4916.png)
+
+* 10 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184940010-d658ebb5-ea7e-49f9-9939-5646fff209ca.png)
+
+* 50 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184940047-4277ca4d-b949-44fd-9280-ad7eb6796035.png)
+
+* 100 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184940073-501d4ab8-82ce-4a96-afc4-1d87785052ba.png)
+
+* 500 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184940104-f037ca73-8da6-47ff-b61c-d3183059f3c3.png)
+
+* 1000 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184940133-174a2820-2f8a-4b75-b510-b5e3b2788e97.png)
+
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 ### 4.1. Preguntas
 1.- ¿Cómo se comportan la bobina y el capacitor en corriente continua (cero Hz)?
