@@ -113,6 +113,57 @@ c. Utilice un multímetro para medir la corriente que atraviesa la resistencia v
 
 ![image](https://user-images.githubusercontent.com/105696051/184937044-1ed74963-0ae9-453f-97c8-c52f7757b8b8.png)
 
+a. Utilice el osciloscopio para observar el voltaje variando la frecuencia entre los valores de 0, 10, 50, 100, 500, 1000 Hz. Anote los valores pico de las ondas observadas.
+
+* 0 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184938944-d85f09a1-12d8-4790-a807-1d7b92f29c25.png)
+
+* 10 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184938975-67a7c618-a637-4e4c-9f67-4a99b6f42d24.png)
+
+* 50 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184938993-1272d5f5-30a9-4b23-9f86-9beae32cd649.png)
+
+* 100 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939007-387afd68-fd7d-4609-ac6b-697dd4c3a10b.png)
+
+* 500 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939021-4f20b41a-2365-41db-9615-de02350882c5.png)
+
+* 1000 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939036-0a2bca64-a090-4680-ae68-2d2276a2856a.png)
+
+b. Utilice un multímetro para medir el voltaje variando la frecuencia entre los valores de 0, 10, 50, 100, 500, 1000 Hz. Anote los resultados.
+
+* 0 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939263-2e39c194-35ce-4659-b97f-bf57fd909361.png)
+
+* 10 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939564-c3569664-c454-4943-83b9-bf18b4e56b6c.png)
+
+* 50 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939595-478456d5-8691-4ca7-8004-7da8bee37c3f.png)
+
+* 100 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939611-ebaa64a3-8fa0-4454-bd00-48317baa3c17.png)
+
+* 500 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939638-2390c326-1317-4e96-86f2-a5482648863c.png)
+
+* 1000 Hz
+
+![image](https://user-images.githubusercontent.com/105696051/184939655-cceffba6-0da7-4fe2-8aa6-738384e4c031.png)
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 ### 4.1. Preguntas
