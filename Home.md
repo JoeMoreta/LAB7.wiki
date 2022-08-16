@@ -6,7 +6,7 @@
 
 ### 1.2 Objetivos Específicos:
 * Analizar el comportamiento de un circuito utilizando un osciloscopio y un multímetro, además verificar las combinaciones serie y paralelo de bobinas y capacitores.
-* Explicar en qué consiste los inductores y capacitores.
+* Explicar en qué consiste los inductores y capacitores mediante un mapa mental.
 
 ## 2. MARCO TEÓRICO 
 
@@ -42,3 +42,4 @@ Los valores eficaces son los valores que tendría una corriente continua, la cua
 ## 7. BIBLIOGRAFÍA:
 * Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
 * https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view
+* https://www.canva.com/design/DAFJf378SFU/3lgUNBNuT4MH8AHj9iWH-Q/edit?utm_content=DAFJf378SFU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
