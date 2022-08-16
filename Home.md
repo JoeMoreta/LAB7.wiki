@@ -13,7 +13,7 @@
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
-4.1. Preguntas
+###4.1. Preguntas
 1.- ¿Cómo se comportan la bobina y el capacitor en corriente continua (cero Hz)?
 
 La bobina en una corriente continua se comporta como un corto circuito y deja pasar la corriente a través de esta sin ninguna oposición.
